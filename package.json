@@ -1,0 +1,10 @@
+{
+  "name": "mini-play-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "游戏运营系统自检模块",
+  "scripts": {
+    "test": "node --test"
+  }
+}
